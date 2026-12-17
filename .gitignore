@@ -1,0 +1,12 @@
+# Cashier backups, exports and local-only data
+*.json
+!menu.json
+*.csv
+*.xlsx
+*.pdf
+*.log
+backups/
+node_modules/
+.env*
+*.zip
+.DS_Store
